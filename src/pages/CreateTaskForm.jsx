@@ -1,15 +1,16 @@
 import TopBar from "../components/TopBar";
 import Sidebar from "../components/Sidebar";
+import TasksForm from "../components/TasksForm";
 
-const Taskform = () => {
+const CreateTaskForm = () => {
   return (
     <div className="min-h-screen border border-b-blue-400">
       <TopBar />
-      <h1>TaskForm</h1>
+      <TasksForm value={"create"}/>
 
       <Sidebar />
     </div>
   );
 };
 
-export default Taskform;
+export default CreateTaskForm;

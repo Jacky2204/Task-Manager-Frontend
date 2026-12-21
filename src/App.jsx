@@ -7,9 +7,10 @@ import Register from "./pages/Register";
 import Home from "./pages/Home";
 import Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
-import Taskform from "./pages/TaskForm";
+import CreateTaskForm from "./pages/CreateTaskForm";
 import Tasks from "./pages/Tasks";
 import Search from "./pages/Search";
+import Admin_Create from "./pages/Admin_Create";
 
 function AppRoutes() {
   const { isAuthenticated } = useAuth();
@@ -31,6 +32,12 @@ function AppRoutes() {
         element={isAuthenticated ? <Navigate to="/dashboard" /> : <Register />}
       />
 
+      {/* Admin create */}
+      <Route
+        path="/admin"
+        element={isAuthenticated ? <Admin_Create /> : <Navigate to="/" />}
+      />
+
       {/* Dashboard */}
       <Route
         path="/dashboard"
@@ -45,8 +52,8 @@ function AppRoutes() {
 
       {/* TaskForm */}
       <Route
-        path="/taskform"
-        element={isAuthenticated ? <Taskform /> : <Navigate to="/" />}
+        path="/CreateTask"
+        element={isAuthenticated ? <CreateTaskForm /> : <Navigate to="/" />}
       />
 
       {/* Search */}

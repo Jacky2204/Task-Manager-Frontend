@@ -12,7 +12,7 @@ import { useNavigate, useLocation } from "react-router-dom";
 
 const Sidebar = () => {
   const Menu = [
-    {
+    { 
       id: 1,
       name: "Dashboard",
       icon: <GoGraph />,
@@ -28,7 +28,7 @@ const Sidebar = () => {
       id: 3,
       name: "Add Task",
       icon: <FaPlus />,
-      path: "/taskform",
+      path: "/createTask",
     },
     {
       id: 4,
